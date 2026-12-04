@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**2** solved · 0 problems · 0 labs · 2 math · 0 intuition
+**3** solved · 0 problems · 0 labs · 3 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [From Thread Index to Memory Address: Row-Major Offsets, Channels and Coalescing](https://www.deep-ml.com/math-problems/331) | easy | 2026-12-04 | [solution](math/0331-from-thread-index-to-memory-address-row-major-offsets-channels-and-coalescing) |
 | [Sizing a CUDA Launch: Ceiling Division, Idle Threads and Grid-Stride Loops](https://www.deep-ml.com/math-problems/330) | easy | 2026-12-04 | [solution](math/0330-sizing-a-cuda-launch-ceiling-division-idle-threads-and-grid-stride-loops) |
+| [The Bandwidth Floor: How Fast Can an Element-wise Kernel Be?](https://www.deep-ml.com/math-problems/332) | medium | 2026-12-04 | [solution](math/0332-the-bandwidth-floor-how-fast-can-an-element-wise-kernel-be) |
 
 ---
 
