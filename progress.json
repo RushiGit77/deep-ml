@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:32:57.377Z",
+  "generated_at": "2026-12-05T09:13:36.590Z",
   "items": {
     "math:330": {
       "kind": "math",
@@ -33,6 +33,17 @@
       "path": "math/0332-the-bandwidth-floor-how-fast-can-an-element-wise-kernel-be",
       "first_solved_at": "2026-12-04T18:32:56.660Z",
       "last_pushed_at": "2026-12-04T18:32:56.660Z"
+    },
+    "math:333": {
+      "kind": "math",
+      "id": "333",
+      "title": "The Reduction Tree: Steps, Adds, Barriers and Rounding Error",
+      "difficulty": "medium",
+      "category": "GPU Programming",
+      "url": "https://www.deep-ml.com/math-problems/333",
+      "path": "math/0333-the-reduction-tree-steps-adds-barriers-and-rounding-error",
+      "first_solved_at": "2026-12-05T03:43:35.145Z",
+      "last_pushed_at": "2026-12-05T03:43:35.145Z"
     }
   }
 }
