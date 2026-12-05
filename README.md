@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 0 problems · 0 labs · 4 math · 0 intuition
+**5** solved · 0 problems · 0 labs · 5 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [From Thread Index to Memory Address: Row-Major Offsets, Channels and Coalescing](https://www.deep-ml.com/math-problems/331) | easy | 2026-12-04 | [solution](math/0331-from-thread-index-to-memory-address-row-major-offsets-channels-and-coalescing) |
 | [Sizing a CUDA Launch: Ceiling Division, Idle Threads and Grid-Stride Loops](https://www.deep-ml.com/math-problems/330) | easy | 2026-12-04 | [solution](math/0330-sizing-a-cuda-launch-ceiling-division-idle-threads-and-grid-stride-loops) |
+| [Naive Matrix Multiply: Loads per Output and Why Tiling Exists](https://www.deep-ml.com/math-problems/334) | medium | 2026-12-05 | [solution](math/0334-naive-matrix-multiply-loads-per-output-and-why-tiling-exists) |
 | [The Bandwidth Floor: How Fast Can an Element-wise Kernel Be?](https://www.deep-ml.com/math-problems/332) | medium | 2026-12-04 | [solution](math/0332-the-bandwidth-floor-how-fast-can-an-element-wise-kernel-be) |
 | [The Reduction Tree: Steps, Adds, Barriers and Rounding Error](https://www.deep-ml.com/math-problems/333) | medium | 2026-12-05 | [solution](math/0333-the-reduction-tree-steps-adds-barriers-and-rounding-error) |
 
