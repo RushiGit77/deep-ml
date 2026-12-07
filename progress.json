@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:21:41.209Z",
+  "generated_at": "2026-12-07T12:13:02.990Z",
   "items": {
     "math:330": {
       "kind": "math",
@@ -55,6 +55,19 @@
       "path": "math/0334-naive-matrix-multiply-loads-per-output-and-why-tiling-exists",
       "first_solved_at": "2026-12-05T04:51:39.874Z",
       "last_pushed_at": "2026-12-05T04:51:39.874Z"
+    },
+    "problem:1201": {
+      "kind": "problem",
+      "id": "1201",
+      "title": "Your First CUDA Kernel: Thread Index",
+      "difficulty": "easy",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1201",
+      "path": "problems/1201-your-first-cuda-kernel-thread-index",
+      "first_solved_at": "2026-12-07T12:13:03.924Z",
+      "last_pushed_at": "2026-12-07T12:13:03.924Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
