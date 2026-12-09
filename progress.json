@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:30:41.004Z",
+  "generated_at": "2026-12-09T10:06:38.094Z",
   "items": {
     "math:330": {
       "kind": "math",
@@ -120,6 +120,19 @@
       "last_pushed_at": "2026-12-09T09:30:41.095Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:1675": {
+      "kind": "problem",
+      "id": "1675",
+      "title": "Sigmoid and GELU with __device__ Functions",
+      "difficulty": "easy",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1675",
+      "path": "problems/1675-sigmoid-and-gelu-with-device-functions",
+      "first_solved_at": "2026-12-09T10:06:38.048Z",
+      "last_pushed_at": "2026-12-09T10:06:38.048Z",
+      "language": "python",
+      "lines": 68
     }
   }
 }
