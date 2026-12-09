@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:48:37.798Z",
+  "generated_at": "2026-12-09T16:44:15.903Z",
   "items": {
     "math:330": {
       "kind": "math",
@@ -159,6 +159,19 @@
       "last_pushed_at": "2026-12-09T12:48:37.935Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:1206": {
+      "kind": "problem",
+      "id": "1206",
+      "title": "Add Two Matrices (2D Grid)",
+      "difficulty": "medium",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1206",
+      "path": "problems/1206-add-two-matrices-2d-grid",
+      "first_solved_at": "2026-12-09T16:44:15.749Z",
+      "last_pushed_at": "2026-12-09T16:44:15.749Z",
+      "language": "python",
+      "lines": 52
     }
   }
 }

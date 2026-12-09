@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**13** solved · 8 problems · 0 labs · 5 math · 0 intuition
+**14** solved · 9 problems · 0 labs · 5 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Sigmoid and GELU with __device__ Functions](https://www.deep-ml.com/problems/1675) | easy | 2026-12-09 | [solution](problems/1675-sigmoid-and-gelu-with-device-functions) |
 | [Vector Addition](https://www.deep-ml.com/problems/1202) | easy | 2026-12-07 | [solution](problems/1202-vector-addition) |
 | [Your First CUDA Kernel: Thread Index](https://www.deep-ml.com/problems/1201) | easy | 2026-12-07 | [solution](problems/1201-your-first-cuda-kernel-thread-index) |
+| [Add Two Matrices (2D Grid)](https://www.deep-ml.com/problems/1206) | medium | 2026-12-09 | [solution](problems/1206-add-two-matrices-2d-grid) |
 
 ## Math
 
