@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:28:46.883Z",
+  "generated_at": "2026-12-09T09:30:41.004Z",
   "items": {
     "math:330": {
       "kind": "math",
@@ -105,6 +105,19 @@
       "path": "problems/1203-scalar-multiply-a-x",
       "first_solved_at": "2026-12-07T15:28:47.231Z",
       "last_pushed_at": "2026-12-07T15:28:47.231Z",
+      "language": "python",
+      "lines": 25
+    },
+    "problem:1204": {
+      "kind": "problem",
+      "id": "1204",
+      "title": "ReLU Activation",
+      "difficulty": "easy",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1204",
+      "path": "problems/1204-relu-activation",
+      "first_solved_at": "2026-12-09T09:30:41.095Z",
+      "last_pushed_at": "2026-12-09T09:30:41.095Z",
       "language": "python",
       "lines": 25
     }
