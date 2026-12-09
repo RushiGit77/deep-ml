@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:31:41.752Z",
+  "generated_at": "2026-12-09T12:48:37.798Z",
   "items": {
     "math:330": {
       "kind": "math",
@@ -146,6 +146,19 @@
       "last_pushed_at": "2026-12-09T10:31:41.493Z",
       "language": "python",
       "lines": 30
+    },
+    "problem:1678": {
+      "kind": "problem",
+      "id": "1678",
+      "title": "RGB to Grayscale with a 2D Grid",
+      "difficulty": "easy",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1678",
+      "path": "problems/1678-rgb-to-grayscale-with-a-2d-grid",
+      "first_solved_at": "2026-12-09T12:48:37.935Z",
+      "last_pushed_at": "2026-12-09T12:48:37.935Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
