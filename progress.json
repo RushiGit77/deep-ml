@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:24:38.697Z",
+  "generated_at": "2026-12-10T10:54:39.917Z",
   "items": {
     "math:330": {
       "kind": "math",
@@ -198,6 +198,19 @@
       "last_pushed_at": "2026-12-10T10:24:37.397Z",
       "language": "python",
       "lines": 54
+    },
+    "problem:1208": {
+      "kind": "problem",
+      "id": "1208",
+      "title": "Dot Product",
+      "difficulty": "medium",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1208",
+      "path": "problems/1208-dot-product",
+      "first_solved_at": "2026-12-10T10:54:39.196Z",
+      "last_pushed_at": "2026-12-10T10:54:39.196Z",
+      "language": "python",
+      "lines": 42
     }
   }
 }
