@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**17** solved · 12 problems · 0 labs · 5 math · 0 intuition
+**18** solved · 13 problems · 0 labs · 5 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Catch a Bad Launch: CUDA Error Checking](https://www.deep-ml.com/problems/1674) | easy | 2026-12-07 | [solution](problems/1674-catch-a-bad-launch-cuda-error-checking) |
 | [Grid-Stride Loop: Square Each Element](https://www.deep-ml.com/problems/1205) | easy | 2026-12-09 | [solution](problems/1205-grid-stride-loop-square-each-element) |
+| [Matrix-Vector Multiply: One Thread per Row](https://www.deep-ml.com/problems/1677) | easy | 2026-12-10 | [solution](problems/1677-matrix-vector-multiply-one-thread-per-row) |
 | [ReLU Activation](https://www.deep-ml.com/problems/1204) | easy | 2026-12-09 | [solution](problems/1204-relu-activation) |
 | [RGB to Grayscale with a 2D Grid](https://www.deep-ml.com/problems/1678) | easy | 2026-12-09 | [solution](problems/1678-rgb-to-grayscale-with-a-2d-grid) |
 | [Scalar Multiply (a * x)](https://www.deep-ml.com/problems/1203) | easy | 2026-12-07 | [solution](problems/1203-scalar-multiply-a-x) |
