@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:07:06.373Z",
+  "generated_at": "2026-12-10T13:12:42.561Z",
   "items": {
     "math:330": {
       "kind": "math",
@@ -224,6 +224,19 @@
       "last_pushed_at": "2026-12-10T12:07:04.798Z",
       "language": "python",
       "lines": 39
+    },
+    "problem:1209": {
+      "kind": "problem",
+      "id": "1209",
+      "title": "Naive Matrix Multiplication",
+      "difficulty": "medium",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1209",
+      "path": "problems/1209-naive-matrix-multiplication",
+      "first_solved_at": "2026-12-10T13:12:41.701Z",
+      "last_pushed_at": "2026-12-10T13:12:41.701Z",
+      "language": "python",
+      "lines": 76
     }
   }
 }
