@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:37:49.902Z",
+  "generated_at": "2026-12-10T10:24:38.697Z",
   "items": {
     "math:330": {
       "kind": "math",
@@ -185,6 +185,19 @@
       "last_pushed_at": "2026-12-10T09:37:48.948Z",
       "language": "python",
       "lines": 62
+    },
+    "problem:1207": {
+      "kind": "problem",
+      "id": "1207",
+      "title": "Parallel Reduction: Array Sum",
+      "difficulty": "medium",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1207",
+      "path": "problems/1207-parallel-reduction-array-sum",
+      "first_solved_at": "2026-12-10T10:24:37.397Z",
+      "last_pushed_at": "2026-12-10T10:24:37.397Z",
+      "language": "python",
+      "lines": 54
     }
   }
 }
