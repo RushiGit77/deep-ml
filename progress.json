@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:12:42.561Z",
+  "generated_at": "2026-12-10T15:21:21.677Z",
   "items": {
     "math:330": {
       "kind": "math",
@@ -237,6 +237,19 @@
       "last_pushed_at": "2026-12-10T13:12:41.701Z",
       "language": "python",
       "lines": 76
+    },
+    "problem:1188": {
+      "kind": "problem",
+      "id": "1188",
+      "title": "Fused Bias+ReLU CUDA Kernel",
+      "difficulty": "medium",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1188",
+      "path": "problems/1188-fused-bias-relu-cuda-kernel",
+      "first_solved_at": "2026-12-10T15:21:19.877Z",
+      "last_pushed_at": "2026-12-10T15:21:19.877Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
