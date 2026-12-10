@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:44:15.903Z",
+  "generated_at": "2026-12-10T09:37:49.902Z",
   "items": {
     "math:330": {
       "kind": "math",
@@ -172,6 +172,19 @@
       "last_pushed_at": "2026-12-09T16:44:15.749Z",
       "language": "python",
       "lines": 52
+    },
+    "problem:1679": {
+      "kind": "problem",
+      "id": "1679",
+      "title": "3x3 Box Blur with Edge Handling",
+      "difficulty": "medium",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1679",
+      "path": "problems/1679-3x3-box-blur-with-edge-handling",
+      "first_solved_at": "2026-12-10T09:37:48.948Z",
+      "last_pushed_at": "2026-12-10T09:37:48.948Z",
+      "language": "python",
+      "lines": 62
     }
   }
 }
